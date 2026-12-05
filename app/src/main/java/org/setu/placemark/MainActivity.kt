@@ -26,6 +26,9 @@ class MainActivity : AppCompatActivity() {
         val addMarkButton =
             findViewById<Button>(R.id.addMarkButton)
 
+        val viewMapButton =
+            findViewById<Button>(R.id.viewMapButton)
+
         viewMarksButton.setOnClickListener {
             Timber.d("View Marks clicked: opening Mark list")
             startActivity(
@@ -40,5 +43,9 @@ class MainActivity : AppCompatActivity() {
             )
         }
 
+        viewMapButton.setOnClickListener {
+            startActivity(Intent(this, MapListActivity::class.java))
+        }
+        AppData.initialize(this)
     }
 }
