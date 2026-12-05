@@ -14,7 +14,6 @@ import androidx.activity.result.contract.ActivityResultContracts
 import android.content.Intent
 import kotlin.jvm.java
 
-
 class AddEditActivity : AppCompatActivity() {
 
     private lateinit var titleInput: EditText
